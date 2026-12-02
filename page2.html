@@ -1,0 +1,233 @@
+<!Doctype html>
+<html lang="en">
+<!--All of this is invisible it is for me-->
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Invisible Hand</title>
+
+  <!--Meta description for SEO-->
+  <meta name="description" content=" An interactive exploration of surveillance capitalisme and how
+  everyday data become vunrable and valuable information to compagnies.">
+
+  <!--Open Graph meta data controls how the page looks when shared on Social Media-->
+  <meta property="og:type" content="article">
+
+  <meta property="og:description" content=" An interactive exploration of surveillance capitalism and how
+  everyday data become vunerable and valuable information to companies ">
+
+
+  <!--The page URL and Image used in Social Media previews-->
+
+  <!--dimmension and alternatives description of the preview-->
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Images taken from my library or pintrest">
+
+  <!--Author and Copyright-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="title" content="The Invisible Hand">
+  <meta name="twitter:image" content="https://hybrid.concordia.ca/btodd/humans/assets/america_pageant_og.jpg">
+
+  <!-- Identifies the prefrred URL for this page to search engines-->
+  <link rel="canonical" href="https://hybrid.concordia.ca/relsa/humans.html">
+
+  <!-- Adds a small icon to the browser tab-->
+  <link rel="icon" type="image/gif" href="assets/favicon.ico.png">
+
+  <!-- Identifies the autor and copyright information-->
+  <meta name="author" content="Razan Elsaygh">
+  <meta name="copyright" content="Razan Elsaygh, student project">
+
+  <!-- Stylesheet Link to connect with the file -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Javascript Link to connect with the file -->
+  <script src="script.js" defer></script>
+
+  <!-- Google fonts (took this from Embeded code)-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Alien+Block&family=Audiowide&family=Blaka&family=Bungee+Tint&family=Fruktur:ital@0;1&family=Londrina+Shadow&family=Londrina+Sketch&family=Love+Ya+Like+A+Sister&family=Noto+Nastaliq+Urdu:wght@400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik+Spray+Paint&family=Tac+One&display=swap"
+    rel="stylesheet">
+
+  <!-- Loads Font Awesome, a library of ready-made icons-->
+  <!-- the socail media icons and hamburger menu this library-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<!--Now strating to creat the website itslef-->
+
+<body>
+
+  <!--Main Wrapper/ div = a division of space-->
+  <div id="revealed-page">
+
+
+
+    <!--Website title-->
+    <header class="title1">
+      <p>An Investigation</p>
+      <p>Case File 02 </p>
+    </header>
+
+
+
+
+    <!--Main Content-->
+    <main class="revealed-content">
+
+      <section class="revealed-intro">
+        <p class="case-label">File 02</p>
+
+        <h1>Pieces of a person.</h1>
+
+        <p>
+          Every day, we reveal parts of ourselves.
+          But how much can these fragements tell someone about us?
+        </p>
+      </section>
+
+      <section class="investigation">
+
+        <div class="investigation-heading">
+          <p>UNLOCK THE FRAGMENTS</p>
+
+        </div>
+
+        <div class="reveal-grid">
+          <!-- Photo 1 -->
+          <button class="reveal-tile" data-reveal="photo" data-next="page4.html">
+            <span class="tile-front">
+              <span class="tile-number">01</span>
+              <span class="tile-content">Photo</span>
+              <span class="tile-hint">Click to reveal</span>
+            </span>
+
+            <span class="tile-back">
+              <img src="assets/IMG_9611.JPG" alt="A photograph shared online">
+              <span class="tile-caption">What was shared</span>
+              <span class="tile-hint">Click to follow this trace</span>
+            </span>
+          </button>
+
+          <!-- Photo2(place) -->
+          <button class="reveal-tile" data-reveal="place" data-next="page4.html">
+            <span class="tile-front">
+              <span class="tile-number">02</span>
+              <span class="tile-content">Place</span>
+              <span class="tile-hint">Click to reveal</span>
+            </span>
+            <span class="tile-back">
+              <img src="assets/_MG_9147.JPG" alt="A place shared online">
+              <span class="tile-caption">What was visited</span>
+              <span class="tile-hint">Click to follow this trace</span>
+            </span>
+          </button>
+
+          <!-- Photo 3(interest) -->
+          <button class="reveal-tile" data-reveal="interest" data-next="page4.html">
+            <span class="tile-front">
+              <span class="tile-number">03</span>
+              <span class="tile-content"> Interest</span>
+              <span class="tile-hint">Click to reveal</span>
+            </span>
+
+            <span class="tile-back">
+              <img src="assets/IMG_9694.JPG" alt="An intrest shared online">
+              <span class="tile-caption">What they enjoy</span>
+              <span class="tile-hint">Click to follow this trace</span>
+            </span>
+          </button>
+
+          <!-- Photo 4 (opinion) -->
+          <button class="reveal-tile" data-reveal="opinion" data-next="page6.html">
+            <span class="tile-front">
+              <span class="tile-number">04</span>
+              <span class="tile-content">Opinion</span>
+              <span class="tile-hint">Click to reveal</span>
+            </span>
+
+            <span class="tile-back">
+              <img src="assets/_MG_9055 - Copy.JPG" alt="A shared opnion online">
+              <span class="tile-caption">Their opinion</span>
+              <span class="tile-hint">Click to follow this trace</span>
+            </span>
+          </button>
+
+          <!-- Photo 5(Routine) -->
+          <button class="reveal-tile" data-reveal="routine" data-next="page6.html">
+            <span class="tile-front">
+              <span class="tile-number">05</span>
+              <span class="tile-content">Routine</span>
+              <span class="tile-hint">Click to reveal</span>
+            </span>
+
+            <span class="tile-back">
+              <img src="assets/_MG_9071.JPG" alt="A daily routine">
+              <span class="tile-caption">Glimpse of their daily life</span>
+              <span class="tile-hint">Click to follow this trace</span>
+            </span>
+          </button>
+
+          <!-- Photo 6 (connection) -->
+          <button class="reveal-tile" data-reveal="connection" data-next="page6.html">
+            <span class="tile-front">
+              <span class="tile-number">06</span>
+              <span class="tile-content">Connection</span>
+              <span class="tile-hint">Click to reveal</span>
+            </span>
+            <span class="tile-back">
+              <img src="assets/IMG_3045.JPG" alt="A sociale connection shared online">
+              <span class="tile-caption">People they interact with</span>
+              <span class="tile-hint">Click to follow this trace</span>
+            </span>
+          </button>
+
+        </div>
+
+        <p class="interaction-note">
+          Each fragement reveals something that was willingly shared.
+        </p>
+    </main>
+
+    <!--Footer-->
+    <footer>
+      <small><em>This Website was created as part of a school project.
+          All content and design are copyright Razan Elsaygh, student, 2026.</em></small>
+    </footer>
+
+  </div>
+
+
+</body>
+
+<!-- Creating the page 2 interaction -->
+<script>
+  // PAGE 2 — REVEALED
+
+  const revealTiles = document.querySelectorAll(".reveal-tile");
+
+  revealTiles.forEach(function (tile) {
+
+    tile.addEventListener("click", function () {
+
+      // First click: reveal the image
+      if (!tile.classList.contains("is-revealed")) {
+        tile.classList.add("is-revealed");
+      }
+
+      // Second click: go to the assigned page
+      else {
+        window.location.href = tile.dataset.next;
+      }
+
+    });
+
+  });
+</script>
+
+</html>
